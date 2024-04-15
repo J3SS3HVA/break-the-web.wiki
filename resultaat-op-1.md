@@ -2,7 +2,7 @@ Ik heb een performance test gedaan bij bbhal.nl
 
 Voordat ik de test begon heb ik alle extension's uitgezet ,want die kunnen de test results beïnvloeden.
 
-### resultaat
+## resultaat desktop
 
 <img width="500px" src="https://github.com/J3SS3HVA/break-the-web/assets/144009667/1faff567-9203-4406-80b7-ff9623bfa824">
 
@@ -28,7 +28,25 @@ De melding geeft aan dat bepaalde bronnen (resources) het eerste laden van je we
 
 mogelijke oplossingen: zorg dat de belangrijkste stylingen inline worden of zet ze bovenaan in de css tussen de { }
 
+## mobile results
 
+De results zijn veel lager bij de mobile versie 
+
+![Schermafbeelding 2024-04-15 135112](https://github.com/J3SS3HVA/break-the-web/assets/144009667/bd359bc4-2812-4e7c-8507-5d2abcea6ba3)
+
+
+
+### oorzaak en oplossing
+
+Dit is de belangrijkste highlight die ik heb gevonden bij het testen van de mobiele versie
+
+** Largest Contentful Paint element **
+
+Largest Contentful Paint (LCP) meet de laadtijd van het grootste zichtbare element op je webpagina
+
+De grootste content is zo groot voor mobile dat hij er 5.5s over doet om te renderen.
+
+Mogelijke oplossing is door de afbeelding optimizen door hem een andere formaat te geven of size te verkleinen
 
 
 
