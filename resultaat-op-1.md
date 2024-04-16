@@ -11,18 +11,18 @@ Voordat ik de test begon heb ik alle extension's uitgezet ,want die kunnen de te
 Hier zie je wat belangrijke punten die ervoor zorgen dat de website trager word.
 Daarbij staat er ook een mogelijke oplossing
 
-** Serve images in next-gen formats **
+**Serve images in next-gen formats** 
 
 Het is een beter idee om de nieuwe image formaats te gebruiken (WebP en AVIF) om dat ze beter comprimeren.
 Dat betekent dat het minder data gebruikt en ook snellere downloads kan krijgen.
 
-** defer offscreen loading **
+**defer offscreen loading**
 
 afbeeldingen laden soms niet in 1 keer daarom is het soms handiger om ze lager in de code te zetten en tekst wat belangrijker is wat eerder in de code te zetten zodat het belangrijkste als eerst laad
 
 De website werkt op wordpress een goeie plugin om dit te fixen is lazy loading. Hierdoor worden media-elementen pas geladen wanneer ze in de viewport komen, wat de initiële laadtijd van de pagina kan verbeteren.
 
-** Eliminate render-blocking resources **
+**Eliminate render-blocking resources**
 
 De melding geeft aan dat bepaalde bronnen (resources) het eerste laden van je webpagina blokkeren. Dit betekent dat sommige JavaScript (JS) en CSS-bestanden de initiële weergave van je pagina vertragen.
 
@@ -40,7 +40,7 @@ De results zijn veel lager bij de mobile versie
 
 Dit is de belangrijkste highlight die ik heb gevonden bij het testen van de mobiele versie
 
-** Largest Contentful Paint element **
+**Largest Contentful Paint element**
 
 Largest Contentful Paint (LCP) meet de laadtijd van het grootste zichtbare element op je webpagina
 
